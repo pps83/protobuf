@@ -71,6 +71,10 @@ absl::flat_hash_map<absl::string_view, std::string> FileVars(
        UniqueName("file_level_enum_descriptors", file, options)},
       {"file_level_service_descriptors",
        UniqueName("file_level_service_descriptors", file, options)},
+      {"static_init", UniqueName("static_init", file, options)},
+      {"var_schemas", UniqueName("schemas", file, options)},
+      {"file_message_globals", UniqueName("file_message_globals", file, options)},
+      {"file_reflection_data", UniqueName("file_reflection_data", file, options)},
   };
 }
 
@@ -711,7 +715,7 @@ void FileGenerator::GenerateStaticInitializer(io::Printer* p) {
           }}},
         R"cc(
           PROTOBUF_ATTRIBUTE_INIT_PRIORITY$priority$ static ::std::false_type
-              _static_init$priority$_ [[maybe_unused]] =
+              _$static_init$_$priority$_ [[maybe_unused]] =
                   ($expr$, ::std::false_type{});
         )cc");
     // Reset the vector because we might be generating many files.
@@ -792,7 +796,7 @@ void FileGenerator::GenerateSource(io::Printer* p) {
 #ifdef PROTOBUF_MESSAGE_GLOBALS
           namespace {
           PROTOBUF_CONSTINIT ::google::protobuf::internal::ReflectionData
-              file_reflection_data[] = {
+              $file_reflection_data$[] = {
                   $reflection_data$,
           };
           }  // namespace
@@ -838,7 +842,7 @@ void FileGenerator::GenerateSource(io::Printer* p) {
         },
         R"cc(
           $weak_defaults$;
-          static const ::_pbi::MessageGlobalsBase* file_message_globals[] = {
+          static const ::_pbi::MessageGlobalsBase* $file_message_globals$[] = {
               $globals$,
           };
         )cc");
@@ -1105,13 +1109,13 @@ void FileGenerator::GenerateReflectionInitializationCode(io::Printer* p) {
           };
 
           static const ::_pbi::MigrationSchema
-              schemas[] ABSL_ATTRIBUTE_SECTION_VARIABLE(protodesc_cold) = {
+              $var_schemas$[] ABSL_ATTRIBUTE_SECTION_VARIABLE(protodesc_cold) = {
                   $schemas$,
           };
         )cc");
     constexpr absl::string_view file_default_instances_code = R"cc(
       static const ::_pbi::MessageGlobalsBase* $nonnull$ const
-          file_message_globals[] = {
+          $file_message_globals$[] = {
               $globals$,
       };
     )cc";
@@ -1137,9 +1141,9 @@ void FileGenerator::GenerateReflectionInitializationCode(io::Printer* p) {
     // MSVC doesn't like empty arrays, so we add a dummy.
     p->Emit(R"cc(
       const ::uint32_t $tablename$::offsets[1] = {};
-      static constexpr ::_pbi::MigrationSchema* $nullable$ schemas = nullptr;
+      static constexpr ::_pbi::MigrationSchema* $nullable$ $var_schemas$ = nullptr;
       static constexpr ::_pbi::MessageGlobalsBase* $nonnull$ const* $nullable$
-          file_message_globals = nullptr;
+          $file_message_globals$ = nullptr;
     )cc");
   }
 
@@ -1266,8 +1270,8 @@ void FileGenerator::GenerateReflectionInitializationCode(io::Printer* p) {
             $deps_ptr$,
             $num_deps$,
             $num_msgs$,
-            schemas,
-            file_message_globals,
+            $var_schemas$,
+            $file_message_globals$,
             $tablename$::offsets,
             $file_level_enum_descriptors$,
             $file_level_service_descriptors$,
