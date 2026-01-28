@@ -3878,6 +3878,7 @@ void MessageGenerator::GenerateInternalGenerateClassData(io::Printer* p) {
             {"is_initialized", is_initialized},
             {"custom_vtable_methods", custom_vtable_methods},
             {"index_in_file_messages", index_in_file_messages_},
+            {"file_reflection_data", UniqueName("file_reflection_data", descriptor_->file(), options_)},
             {"tracker_on_get_metadata",
              [&] {
                if (HasTracker(descriptor_, options_)) {
@@ -3902,7 +3903,7 @@ void MessageGenerator::GenerateInternalGenerateClassData(io::Printer* p) {
                 $custom_vtable_methods$,
 #endif  // PROTOBUF_CUSTOM_VTABLE
                 PROTOBUF_FIELD_OFFSET($Msg$, $cached_size$),
-                &file_reflection_data[$index_in_file_messages$],
+                &$file_reflection_data$[$index_in_file_messages$],
             };
           }
         )cc");
@@ -5643,9 +5644,13 @@ void MessageGenerator::GenerateSourceDefaultInstance(io::Printer* p) {
           {"implicit_weak_descriptor_tail",
            [&] {
              if (!use_implicit_weak_descriptor) return;
-             p->Emit({{"index", index_in_file_messages_}}, R"cc(
+             p->Emit({{"index", index_in_file_messages_},
+                      {"file_message_globals",
+                       UniqueName("file_message_globals", descriptor_->file(),
+                                  options_)}},
+                     R"cc(
                ::_pbi::WeakDescriptorDefaultTail tail = {
-                   file_message_globals + $index$, sizeof($globals_type$)};
+                   $file_message_globals$ + $index$, sizeof($globals_type$)};
              )cc");
            }},
           Sub({"SECTION",
