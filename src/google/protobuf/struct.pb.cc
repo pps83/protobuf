@@ -23,7 +23,10 @@
 
 // Must be included last.
 #include "google/protobuf/port_def.inc"
+#ifndef PROTOBUF_PRAGMA_INIT_SEG_USED
+#define PROTOBUF_PRAGMA_INIT_SEG_USED
 PROTOBUF_PRAGMA_INIT_SEG
+#endif
 namespace _pb = ::google::protobuf;
 namespace _pbi = ::google::protobuf::internal;
 namespace _fl = ::google::protobuf::internal::field_layout;
@@ -34,7 +37,7 @@ namespace _fl = ::google::protobuf::internal::field_layout;
 #endif
 namespace {
 PROTOBUF_CONSTINIT ::google::protobuf::internal::ReflectionData
-    file_reflection_data[] = {
+    file_reflection_data_google_2fprotobuf_2fstruct_2eproto[] = {
         // ::google::protobuf::Struct_FieldsEntry_DoNotUse
         {&::_pbi::kDescriptorMethods, &::descriptor_table_google_2fprotobuf_2fstruct_2eproto, /* tracker*/ nullptr,},
         // ::google::protobuf::Struct
@@ -135,7 +138,7 @@ constexpr auto ListValue::_Internal::GenerateClassData() {
       &Clear, &ByteSizeLong, &_InternalSerialize,
 #endif  // PROTOBUF_CUSTOM_VTABLE
       PROTOBUF_FIELD_OFFSET(ListValue, _impl_._cached_size_),
-      &file_reflection_data[3],
+      &file_reflection_data_google_2fprotobuf_2fstruct_2eproto[3],
   };
 }
 struct ListValueGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
@@ -254,7 +257,7 @@ constexpr auto Struct::_Internal::GenerateClassData() {
       &Clear, &ByteSizeLong, &_InternalSerialize,
 #endif  // PROTOBUF_CUSTOM_VTABLE
       PROTOBUF_FIELD_OFFSET(Struct, _impl_._cached_size_),
-      &file_reflection_data[1],
+      &file_reflection_data_google_2fprotobuf_2fstruct_2eproto[1],
   };
 }
 struct StructGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
@@ -398,7 +401,7 @@ constexpr auto Struct_FieldsEntry_DoNotUse::_Internal::GenerateClassData() {
           Super_::_InternalSerializeImpl,
 #endif  // PROTOBUF_CUSTOM_VTABLE
       PROTOBUF_FIELD_OFFSET(Struct_FieldsEntry_DoNotUse, _impl_._cached_size_),
-      &file_reflection_data[0],
+      &file_reflection_data_google_2fprotobuf_2fstruct_2eproto[0],
   };
 }
 struct Struct_FieldsEntry_DoNotUseGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
@@ -523,7 +526,7 @@ constexpr auto Value::_Internal::GenerateClassData() {
       &Clear, &ByteSizeLong, &_InternalSerialize,
 #endif  // PROTOBUF_CUSTOM_VTABLE
       PROTOBUF_FIELD_OFFSET(Value, _impl_._cached_size_),
-      &file_reflection_data[2],
+      &file_reflection_data_google_2fprotobuf_2fstruct_2eproto[2],
   };
 }
 struct ValueGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
@@ -585,14 +588,14 @@ const ::uint32_t
 };
 
 static const ::_pbi::MigrationSchema
-    schemas[] ABSL_ATTRIBUTE_SECTION_VARIABLE(protodesc_cold) = {
+    schemas_google_2fprotobuf_2fstruct_2eproto[] ABSL_ATTRIBUTE_SECTION_VARIABLE(protodesc_cold) = {
         {0, sizeof(::google::protobuf::Struct_FieldsEntry_DoNotUse)},
         {7, sizeof(::google::protobuf::Struct)},
         {12, sizeof(::google::protobuf::Value)},
         {21, sizeof(::google::protobuf::ListValue)},
 };
 static const ::_pbi::MessageGlobalsBase* PROTOBUF_NONNULL const
-    file_message_globals[] = {
+    file_message_globals_google_2fprotobuf_2fstruct_2eproto[] = {
         &::google::protobuf::Struct_FieldsEntry_DoNotUse_globals_,
         &::google::protobuf::Struct_globals_,
         &::google::protobuf::Value_globals_,
@@ -628,8 +631,8 @@ PROTOBUF_CONSTINIT const ::_pbi::DescriptorTable descriptor_table_google_2fproto
     nullptr,
     0,
     4,
-    schemas,
-    file_message_globals,
+    schemas_google_2fprotobuf_2fstruct_2eproto,
+    file_message_globals_google_2fprotobuf_2fstruct_2eproto,
     TableStruct_google_2fprotobuf_2fstruct_2eproto::offsets,
     file_level_enum_descriptors_google_2fprotobuf_2fstruct_2eproto,
     file_level_service_descriptors_google_2fprotobuf_2fstruct_2eproto,
@@ -1474,7 +1477,7 @@ namespace protobuf {
 }  // namespace google
 // @@protoc_insertion_point(global_scope)
 PROTOBUF_ATTRIBUTE_INIT_PRIORITY2 static ::std::false_type
-    _static_init2_ [[maybe_unused]] =
+    _static_init_google_2fprotobuf_2fstruct_2eproto_2_ [[maybe_unused]] =
         (::_pbi::AddDescriptors(&descriptor_table_google_2fprotobuf_2fstruct_2eproto),
          ::std::false_type{});
 #include "google/protobuf/port_undef.inc"

@@ -23,7 +23,10 @@
 
 // Must be included last.
 #include "google/protobuf/port_def.inc"
+#ifndef PROTOBUF_PRAGMA_INIT_SEG_USED
+#define PROTOBUF_PRAGMA_INIT_SEG_USED
 PROTOBUF_PRAGMA_INIT_SEG
+#endif
 namespace _pb = ::google::protobuf;
 namespace _pbi = ::google::protobuf::internal;
 namespace _fl = ::google::protobuf::internal::field_layout;
@@ -34,7 +37,7 @@ namespace _fl = ::google::protobuf::internal::field_layout;
 #endif
 namespace {
 PROTOBUF_CONSTINIT ::google::protobuf::internal::ReflectionData
-    file_reflection_data[] = {
+    file_reflection_data_google_2fprotobuf_2fdescriptor_2eproto[] = {
         // ::google::protobuf::FileDescriptorSet
         {&::_pbi::kDescriptorMethods, &::descriptor_table_google_2fprotobuf_2fdescriptor_2eproto, /* tracker*/ nullptr,},
         // ::google::protobuf::FileDescriptorProto
@@ -203,7 +206,7 @@ constexpr auto UninterpretedOption_NamePart::_Internal::GenerateClassData() {
       &Clear, &ByteSizeLong, &_InternalSerialize,
 #endif  // PROTOBUF_CUSTOM_VTABLE
       PROTOBUF_FIELD_OFFSET(UninterpretedOption_NamePart, _impl_._cached_size_),
-      &file_reflection_data[24],
+      &file_reflection_data_google_2fprotobuf_2fdescriptor_2eproto[24],
   };
 }
 struct UninterpretedOption_NamePartGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
@@ -367,7 +370,7 @@ constexpr auto SourceCodeInfo_Location::_Internal::GenerateClassData() {
       &Clear, &ByteSizeLong, &_InternalSerialize,
 #endif  // PROTOBUF_CUSTOM_VTABLE
       PROTOBUF_FIELD_OFFSET(SourceCodeInfo_Location, _impl_._cached_size_),
-      &file_reflection_data[31],
+      &file_reflection_data_google_2fprotobuf_2fdescriptor_2eproto[31],
   };
 }
 struct SourceCodeInfo_LocationGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
@@ -523,7 +526,7 @@ constexpr auto GeneratedCodeInfo_Annotation::_Internal::GenerateClassData() {
       &Clear, &ByteSizeLong, &_InternalSerialize,
 #endif  // PROTOBUF_CUSTOM_VTABLE
       PROTOBUF_FIELD_OFFSET(GeneratedCodeInfo_Annotation, _impl_._cached_size_),
-      &file_reflection_data[33],
+      &file_reflection_data_google_2fprotobuf_2fdescriptor_2eproto[33],
   };
 }
 struct GeneratedCodeInfo_AnnotationGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
@@ -679,7 +682,7 @@ constexpr auto FieldOptions_FeatureSupport::_Internal::GenerateClassData() {
       &Clear, &ByteSizeLong, &_InternalSerialize,
 #endif  // PROTOBUF_CUSTOM_VTABLE
       PROTOBUF_FIELD_OFFSET(FieldOptions_FeatureSupport, _impl_._cached_size_),
-      &file_reflection_data[17],
+      &file_reflection_data_google_2fprotobuf_2fdescriptor_2eproto[17],
   };
 }
 struct FieldOptions_FeatureSupportGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
@@ -807,7 +810,7 @@ constexpr auto FieldOptions_EditionDefault::_Internal::GenerateClassData() {
       &Clear, &ByteSizeLong, &_InternalSerialize,
 #endif  // PROTOBUF_CUSTOM_VTABLE
       PROTOBUF_FIELD_OFFSET(FieldOptions_EditionDefault, _impl_._cached_size_),
-      &file_reflection_data[16],
+      &file_reflection_data_google_2fprotobuf_2fdescriptor_2eproto[16],
   };
 }
 struct FieldOptions_EditionDefaultGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
@@ -908,7 +911,7 @@ constexpr auto FeatureSet_VisibilityFeature::_Internal::GenerateClassData() {
       &FeatureSet_VisibilityFeature::Clear, &FeatureSet_VisibilityFeature::ByteSizeLong, &FeatureSet_VisibilityFeature::_InternalSerialize,
 #endif  // PROTOBUF_CUSTOM_VTABLE
       PROTOBUF_FIELD_OFFSET(FeatureSet_VisibilityFeature, _impl_._cached_size_),
-      &file_reflection_data[26],
+      &file_reflection_data_google_2fprotobuf_2fdescriptor_2eproto[26],
   };
 }
 struct FeatureSet_VisibilityFeatureGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
@@ -1009,7 +1012,7 @@ constexpr auto FeatureSet_ProtoLimitsFeature::_Internal::GenerateClassData() {
       &FeatureSet_ProtoLimitsFeature::Clear, &FeatureSet_ProtoLimitsFeature::ByteSizeLong, &FeatureSet_ProtoLimitsFeature::_InternalSerialize,
 #endif  // PROTOBUF_CUSTOM_VTABLE
       PROTOBUF_FIELD_OFFSET(FeatureSet_ProtoLimitsFeature, _impl_._cached_size_),
-      &file_reflection_data[27],
+      &file_reflection_data_google_2fprotobuf_2fdescriptor_2eproto[27],
   };
 }
 struct FeatureSet_ProtoLimitsFeatureGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
@@ -1199,7 +1202,7 @@ constexpr auto FeatureSet::_Internal::GenerateClassData() {
       &Clear, &ByteSizeLong, &_InternalSerialize,
 #endif  // PROTOBUF_CUSTOM_VTABLE
       PROTOBUF_FIELD_OFFSET(FeatureSet, _impl_._cached_size_),
-      &file_reflection_data[28],
+      &file_reflection_data_google_2fprotobuf_2fdescriptor_2eproto[28],
   };
 }
 struct FeatureSetGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
@@ -1351,7 +1354,7 @@ constexpr auto ExtensionRangeOptions_Declaration::_Internal::GenerateClassData()
       &Clear, &ByteSizeLong, &_InternalSerialize,
 #endif  // PROTOBUF_CUSTOM_VTABLE
       PROTOBUF_FIELD_OFFSET(ExtensionRangeOptions_Declaration, _impl_._cached_size_),
-      &file_reflection_data[5],
+      &file_reflection_data_google_2fprotobuf_2fdescriptor_2eproto[5],
   };
 }
 struct ExtensionRangeOptions_DeclarationGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
@@ -1475,7 +1478,7 @@ constexpr auto EnumDescriptorProto_EnumReservedRange::_Internal::GenerateClassDa
       &Clear, &ByteSizeLong, &_InternalSerialize,
 #endif  // PROTOBUF_CUSTOM_VTABLE
       PROTOBUF_FIELD_OFFSET(EnumDescriptorProto_EnumReservedRange, _impl_._cached_size_),
-      &file_reflection_data[9],
+      &file_reflection_data_google_2fprotobuf_2fdescriptor_2eproto[9],
   };
 }
 struct EnumDescriptorProto_EnumReservedRangeGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
@@ -1599,7 +1602,7 @@ constexpr auto DescriptorProto_ReservedRange::_Internal::GenerateClassData() {
       &Clear, &ByteSizeLong, &_InternalSerialize,
 #endif  // PROTOBUF_CUSTOM_VTABLE
       PROTOBUF_FIELD_OFFSET(DescriptorProto_ReservedRange, _impl_._cached_size_),
-      &file_reflection_data[3],
+      &file_reflection_data_google_2fprotobuf_2fdescriptor_2eproto[3],
   };
 }
 struct DescriptorProto_ReservedRangeGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
@@ -1771,7 +1774,7 @@ constexpr auto UninterpretedOption::_Internal::GenerateClassData() {
       &Clear, &ByteSizeLong, &_InternalSerialize,
 #endif  // PROTOBUF_CUSTOM_VTABLE
       PROTOBUF_FIELD_OFFSET(UninterpretedOption, _impl_._cached_size_),
-      &file_reflection_data[25],
+      &file_reflection_data_google_2fprotobuf_2fdescriptor_2eproto[25],
   };
 }
 struct UninterpretedOptionGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
@@ -1894,7 +1897,7 @@ constexpr auto SourceCodeInfo::_Internal::GenerateClassData() {
       &Clear, &ByteSizeLong, &_InternalSerialize,
 #endif  // PROTOBUF_CUSTOM_VTABLE
       PROTOBUF_FIELD_OFFSET(SourceCodeInfo, _impl_._cached_size_),
-      &file_reflection_data[32],
+      &file_reflection_data_google_2fprotobuf_2fdescriptor_2eproto[32],
   };
 }
 struct SourceCodeInfoGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
@@ -2017,7 +2020,7 @@ constexpr auto GeneratedCodeInfo::_Internal::GenerateClassData() {
       &Clear, &ByteSizeLong, &_InternalSerialize,
 #endif  // PROTOBUF_CUSTOM_VTABLE
       PROTOBUF_FIELD_OFFSET(GeneratedCodeInfo, _impl_._cached_size_),
-      &file_reflection_data[34],
+      &file_reflection_data_google_2fprotobuf_2fdescriptor_2eproto[34],
   };
 }
 struct GeneratedCodeInfoGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
@@ -2153,7 +2156,7 @@ constexpr auto FeatureSetDefaults_FeatureSetEditionDefault::_Internal::GenerateC
       &Clear, &ByteSizeLong, &_InternalSerialize,
 #endif  // PROTOBUF_CUSTOM_VTABLE
       PROTOBUF_FIELD_OFFSET(FeatureSetDefaults_FeatureSetEditionDefault, _impl_._cached_size_),
-      &file_reflection_data[29],
+      &file_reflection_data_google_2fprotobuf_2fdescriptor_2eproto[29],
   };
 }
 struct FeatureSetDefaults_FeatureSetEditionDefaultGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
@@ -2296,7 +2299,7 @@ constexpr auto ServiceOptions::_Internal::GenerateClassData() {
       &Clear, &ByteSizeLong, &_InternalSerialize,
 #endif  // PROTOBUF_CUSTOM_VTABLE
       PROTOBUF_FIELD_OFFSET(ServiceOptions, _impl_._cached_size_),
-      &file_reflection_data[22],
+      &file_reflection_data_google_2fprotobuf_2fdescriptor_2eproto[22],
   };
 }
 struct ServiceOptionsGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
@@ -2431,7 +2434,7 @@ constexpr auto OneofOptions::_Internal::GenerateClassData() {
       &Clear, &ByteSizeLong, &_InternalSerialize,
 #endif  // PROTOBUF_CUSTOM_VTABLE
       PROTOBUF_FIELD_OFFSET(OneofOptions, _impl_._cached_size_),
-      &file_reflection_data[19],
+      &file_reflection_data_google_2fprotobuf_2fdescriptor_2eproto[19],
   };
 }
 struct OneofOptionsGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
@@ -2585,7 +2588,7 @@ constexpr auto MethodOptions::_Internal::GenerateClassData() {
       &Clear, &ByteSizeLong, &_InternalSerialize,
 #endif  // PROTOBUF_CUSTOM_VTABLE
       PROTOBUF_FIELD_OFFSET(MethodOptions, _impl_._cached_size_),
-      &file_reflection_data[23],
+      &file_reflection_data_google_2fprotobuf_2fdescriptor_2eproto[23],
   };
 }
 struct MethodOptionsGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
@@ -2748,7 +2751,7 @@ constexpr auto MessageOptions::_Internal::GenerateClassData() {
       &Clear, &ByteSizeLong, &_InternalSerialize,
 #endif  // PROTOBUF_CUSTOM_VTABLE
       PROTOBUF_FIELD_OFFSET(MessageOptions, _impl_._cached_size_),
-      &file_reflection_data[15],
+      &file_reflection_data_google_2fprotobuf_2fdescriptor_2eproto[15],
   };
 }
 struct MessageOptionsGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
@@ -3036,7 +3039,7 @@ constexpr auto FileOptions::_Internal::GenerateClassData() {
       &Clear, &ByteSizeLong, &_InternalSerialize,
 #endif  // PROTOBUF_CUSTOM_VTABLE
       PROTOBUF_FIELD_OFFSET(FileOptions, _impl_._cached_size_),
-      &file_reflection_data[14],
+      &file_reflection_data_google_2fprotobuf_2fdescriptor_2eproto[14],
   };
 }
 struct FileOptionsGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
@@ -3257,7 +3260,7 @@ constexpr auto FieldOptions::_Internal::GenerateClassData() {
       &Clear, &ByteSizeLong, &_InternalSerialize,
 #endif  // PROTOBUF_CUSTOM_VTABLE
       PROTOBUF_FIELD_OFFSET(FieldOptions, _impl_._cached_size_),
-      &file_reflection_data[18],
+      &file_reflection_data_google_2fprotobuf_2fdescriptor_2eproto[18],
   };
 }
 struct FieldOptionsGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
@@ -3392,7 +3395,7 @@ constexpr auto FeatureSetDefaults::_Internal::GenerateClassData() {
       &Clear, &ByteSizeLong, &_InternalSerialize,
 #endif  // PROTOBUF_CUSTOM_VTABLE
       PROTOBUF_FIELD_OFFSET(FeatureSetDefaults, _impl_._cached_size_),
-      &file_reflection_data[30],
+      &file_reflection_data_google_2fprotobuf_2fdescriptor_2eproto[30],
   };
 }
 struct FeatureSetDefaultsGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
@@ -3548,7 +3551,7 @@ constexpr auto ExtensionRangeOptions::_Internal::GenerateClassData() {
       &Clear, &ByteSizeLong, &_InternalSerialize,
 #endif  // PROTOBUF_CUSTOM_VTABLE
       PROTOBUF_FIELD_OFFSET(ExtensionRangeOptions, _impl_._cached_size_),
-      &file_reflection_data[6],
+      &file_reflection_data_google_2fprotobuf_2fdescriptor_2eproto[6],
   };
 }
 struct ExtensionRangeOptionsGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
@@ -3706,7 +3709,7 @@ constexpr auto EnumValueOptions::_Internal::GenerateClassData() {
       &Clear, &ByteSizeLong, &_InternalSerialize,
 #endif  // PROTOBUF_CUSTOM_VTABLE
       PROTOBUF_FIELD_OFFSET(EnumValueOptions, _impl_._cached_size_),
-      &file_reflection_data[21],
+      &file_reflection_data_google_2fprotobuf_2fdescriptor_2eproto[21],
   };
 }
 struct EnumValueOptionsGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
@@ -3860,7 +3863,7 @@ constexpr auto EnumOptions::_Internal::GenerateClassData() {
       &Clear, &ByteSizeLong, &_InternalSerialize,
 #endif  // PROTOBUF_CUSTOM_VTABLE
       PROTOBUF_FIELD_OFFSET(EnumOptions, _impl_._cached_size_),
-      &file_reflection_data[20],
+      &file_reflection_data_google_2fprotobuf_2fdescriptor_2eproto[20],
   };
 }
 struct EnumOptionsGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
@@ -3988,7 +3991,7 @@ constexpr auto OneofDescriptorProto::_Internal::GenerateClassData() {
       &Clear, &ByteSizeLong, &_InternalSerialize,
 #endif  // PROTOBUF_CUSTOM_VTABLE
       PROTOBUF_FIELD_OFFSET(OneofDescriptorProto, _impl_._cached_size_),
-      &file_reflection_data[8],
+      &file_reflection_data_google_2fprotobuf_2fdescriptor_2eproto[8],
   };
 }
 struct OneofDescriptorProtoGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
@@ -4150,7 +4153,7 @@ constexpr auto MethodDescriptorProto::_Internal::GenerateClassData() {
       &Clear, &ByteSizeLong, &_InternalSerialize,
 #endif  // PROTOBUF_CUSTOM_VTABLE
       PROTOBUF_FIELD_OFFSET(MethodDescriptorProto, _impl_._cached_size_),
-      &file_reflection_data[13],
+      &file_reflection_data_google_2fprotobuf_2fdescriptor_2eproto[13],
   };
 }
 struct MethodDescriptorProtoGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
@@ -4353,7 +4356,7 @@ constexpr auto FieldDescriptorProto::_Internal::GenerateClassData() {
       &Clear, &ByteSizeLong, &_InternalSerialize,
 #endif  // PROTOBUF_CUSTOM_VTABLE
       PROTOBUF_FIELD_OFFSET(FieldDescriptorProto, _impl_._cached_size_),
-      &file_reflection_data[7],
+      &file_reflection_data_google_2fprotobuf_2fdescriptor_2eproto[7],
   };
 }
 struct FieldDescriptorProtoGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
@@ -4489,7 +4492,7 @@ constexpr auto EnumValueDescriptorProto::_Internal::GenerateClassData() {
       &Clear, &ByteSizeLong, &_InternalSerialize,
 #endif  // PROTOBUF_CUSTOM_VTABLE
       PROTOBUF_FIELD_OFFSET(EnumValueDescriptorProto, _impl_._cached_size_),
-      &file_reflection_data[11],
+      &file_reflection_data_google_2fprotobuf_2fdescriptor_2eproto[11],
   };
 }
 struct EnumValueDescriptorProtoGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
@@ -4623,7 +4626,7 @@ constexpr auto DescriptorProto_ExtensionRange::_Internal::GenerateClassData() {
       &Clear, &ByteSizeLong, &_InternalSerialize,
 #endif  // PROTOBUF_CUSTOM_VTABLE
       PROTOBUF_FIELD_OFFSET(DescriptorProto_ExtensionRange, _impl_._cached_size_),
-      &file_reflection_data[2],
+      &file_reflection_data_google_2fprotobuf_2fdescriptor_2eproto[2],
   };
 }
 struct DescriptorProto_ExtensionRangeGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
@@ -4764,7 +4767,7 @@ constexpr auto ServiceDescriptorProto::_Internal::GenerateClassData() {
       &Clear, &ByteSizeLong, &_InternalSerialize,
 #endif  // PROTOBUF_CUSTOM_VTABLE
       PROTOBUF_FIELD_OFFSET(ServiceDescriptorProto, _impl_._cached_size_),
-      &file_reflection_data[12],
+      &file_reflection_data_google_2fprotobuf_2fdescriptor_2eproto[12],
   };
 }
 struct ServiceDescriptorProtoGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
@@ -4937,7 +4940,7 @@ constexpr auto EnumDescriptorProto::_Internal::GenerateClassData() {
       &Clear, &ByteSizeLong, &_InternalSerialize,
 #endif  // PROTOBUF_CUSTOM_VTABLE
       PROTOBUF_FIELD_OFFSET(EnumDescriptorProto, _impl_._cached_size_),
-      &file_reflection_data[10],
+      &file_reflection_data_google_2fprotobuf_2fdescriptor_2eproto[10],
   };
 }
 struct EnumDescriptorProtoGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
@@ -5173,7 +5176,7 @@ constexpr auto DescriptorProto::_Internal::GenerateClassData() {
       &Clear, &ByteSizeLong, &_InternalSerialize,
 #endif  // PROTOBUF_CUSTOM_VTABLE
       PROTOBUF_FIELD_OFFSET(DescriptorProto, _impl_._cached_size_),
-      &file_reflection_data[4],
+      &file_reflection_data_google_2fprotobuf_2fdescriptor_2eproto[4],
   };
 }
 struct DescriptorProtoGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
@@ -5429,7 +5432,7 @@ constexpr auto FileDescriptorProto::_Internal::GenerateClassData() {
       &Clear, &ByteSizeLong, &_InternalSerialize,
 #endif  // PROTOBUF_CUSTOM_VTABLE
       PROTOBUF_FIELD_OFFSET(FileDescriptorProto, _impl_._cached_size_),
-      &file_reflection_data[1],
+      &file_reflection_data_google_2fprotobuf_2fdescriptor_2eproto[1],
   };
 }
 struct FileDescriptorProtoGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
@@ -5552,7 +5555,7 @@ constexpr auto FileDescriptorSet::_Internal::GenerateClassData() {
       &Clear, &ByteSizeLong, &_InternalSerialize,
 #endif  // PROTOBUF_CUSTOM_VTABLE
       PROTOBUF_FIELD_OFFSET(FileDescriptorSet, _impl_._cached_size_),
-      &file_reflection_data[0],
+      &file_reflection_data_google_2fprotobuf_2fdescriptor_2eproto[0],
   };
 }
 struct FileDescriptorSetGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
@@ -6066,7 +6069,7 @@ const ::uint32_t
 };
 
 static const ::_pbi::MigrationSchema
-    schemas[] ABSL_ATTRIBUTE_SECTION_VARIABLE(protodesc_cold) = {
+    schemas_google_2fprotobuf_2fdescriptor_2eproto[] ABSL_ATTRIBUTE_SECTION_VARIABLE(protodesc_cold) = {
         {0, sizeof(::google::protobuf::FileDescriptorSet)},
         {6, sizeof(::google::protobuf::FileDescriptorProto)},
         {37, sizeof(::google::protobuf::DescriptorProto_ExtensionRange)},
@@ -6104,7 +6107,7 @@ static const ::_pbi::MigrationSchema
         {462, sizeof(::google::protobuf::GeneratedCodeInfo)},
 };
 static const ::_pbi::MessageGlobalsBase* PROTOBUF_NONNULL const
-    file_message_globals[] = {
+    file_message_globals_google_2fprotobuf_2fdescriptor_2eproto[] = {
         &::google::protobuf::FileDescriptorSet_globals_,
         &::google::protobuf::FileDescriptorProto_globals_,
         &::google::protobuf::DescriptorProto_ExtensionRange_globals_,
@@ -6449,8 +6452,8 @@ PROTOBUF_CONSTINIT const ::_pbi::DescriptorTable descriptor_table_google_2fproto
     nullptr,
     0,
     35,
-    schemas,
-    file_message_globals,
+    schemas_google_2fprotobuf_2fdescriptor_2eproto,
+    file_message_globals_google_2fprotobuf_2fdescriptor_2eproto,
     TableStruct_google_2fprotobuf_2fdescriptor_2eproto::offsets,
     file_level_enum_descriptors_google_2fprotobuf_2fdescriptor_2eproto,
     file_level_service_descriptors_google_2fprotobuf_2fdescriptor_2eproto,
