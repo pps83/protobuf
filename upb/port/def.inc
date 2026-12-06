@@ -415,8 +415,10 @@ Error, UINTPTR_MAX is undefined
 /* UPB_SETJMP() / UPB_LONGJMP() */
 // Android uses a custom libc that does not implement all of posix, but it has
 // had sigsetjmp/siglongjmp forever on arm and since API 12 on x86. Apple has
-// sigsetjmp, but does not define the posix feature test macro.
-#if defined(__APPLE__) || defined(_POSIX_C_SOURCE) || defined(__ANDROID__)
+// sigsetjmp, but does not define the posix feature test macro. Cygwin has
+// sigsetjmp too, but it takes a sigjmp_buf, which is larger than a jmp_buf.
+#if !defined(__CYGWIN__) && \
+    (defined(__APPLE__) || defined(_POSIX_C_SOURCE) || defined(__ANDROID__))
 // avoid setting/restoring signal mask, which involves costly syscalls
 #define UPB_SETJMP(buf) sigsetjmp(buf, 0)
 #define UPB_LONGJMP(buf, val) siglongjmp(buf, val)
