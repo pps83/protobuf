@@ -889,8 +889,8 @@ class PROTOBUF_EXPORT ExtensionSet {
 
   struct LargeRep {
     int unused_padding;
-    uint16_t flat_capacity = ~uint16_t{};
-    uint16_t flat_size = ~uint16_t{};
+    uint16_t flat_capacity = static_cast<uint16_t>(~uint16_t{});
+    uint16_t flat_size = static_cast<uint16_t>(~uint16_t{});
     LargeMap large;
   };
 
